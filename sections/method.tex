@@ -1,0 +1,25 @@
+% sections/method.tex
+
+\section{Method}
+
+We adopt a standard encoder--decoder architecture.
+Given an input sequence
+\(
+\mathbf{x} = (x_1, x_2, \ldots, x_T),
+\)
+the encoder produces a sequence of hidden states
+\(
+\mathbf{h} = (h_1, h_2, \ldots, h_T).
+\)
+
+The decoder predicts the target sequence
+\(
+\mathbf{y} = (y_1, y_2, \ldots, y_{T'}),
+\)
+by modeling the conditional probability
+\[
+p(\mathbf{y} \mid \mathbf{x}) = \prod_{t=1}^{T'} p(y_t \mid y_{<t}, \mathbf{h}).
+\]
+
+During training, teacher forcing is applied, while during inference, decoding
+is performed using greedy or beam search strategies.

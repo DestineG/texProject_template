@@ -1,0 +1,15 @@
+% sections/experiment.tex
+
+\section{Experiments}
+
+We evaluate our model on a standard Chinese--English machine translation dataset.
+Models are trained using cross-entropy loss and optimized with Adam.
+
+\subsection{Implementation Details}
+The hidden dimension is set to 512, and the beam size is fixed to 4 during
+inference.
+All experiments are conducted on a single GPU.
+
+\subsection{Results}
+The proposed model achieves comparable BLEU scores to baseline methods while
+maintaining a simpler architecture.

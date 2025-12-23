@@ -1,0 +1,22 @@
+% main.tex
+% build command: latexmk -xelatex -output-directory=build main.tex
+
+\documentclass{article}
+
+\input{macros/settings}
+\input{macros/commands}
+\input{macros/symbols}
+
+\begin{document}
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/method}
+\input{sections/experiment}
+\input{sections/conclusion}
+
+\bibliographystyle{plain}
+\bibliography{bibliography/refs}
+
+\end{document}
