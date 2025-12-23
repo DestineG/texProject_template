@@ -7,6 +7,11 @@
 \input{macros/commands}
 \input{macros/symbols}
 
+% ===============================
+% PDF 超链接支持，放后面，是为了让它在 所有宏包修改完命令后 才去生成 PDF 超链接，保证引用、章节、文献的跳转都正确
+% ===============================
+\usepackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue]{hyperref}
+
 \begin{document}
 
 \input{sections/abstract}
